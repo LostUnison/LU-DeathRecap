@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: |cffd97757LU - Death Recap v1.0|r
+## Notes: Shows what killed you: last hits, heals and health before death. Type /recap to open.
+## Author: Lost Unison
+## Version: 1.0
+## OptionalDeps: ElvUI, LU-UI
+## SavedVariablesPerCharacter: DeathRecapDB
+DeathRecap.lua
