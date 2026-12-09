@@ -5,7 +5,11 @@ Shows what killed you on WoW 3.3.5a (Warmane, Interface 30300). It lists your la
 Standalone. It needs no other addon. If ElvUI or LU - UI is loaded, the window is skinned to match.
 
 ## Screenshots
-*Screenshots coming soon.*
+![Death Recap window](screenshots/recap%20window.png)
+
+The Report button output in chat:
+
+![Report in chat](screenshots/report%20chat.png)
 
 ## Install
 Download `LU-DeathRecap v1.0.zip` from the [Releases](../../releases) page (not the green Code button).
