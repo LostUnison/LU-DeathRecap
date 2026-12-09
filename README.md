@@ -47,5 +47,25 @@ Steps to reproduce:
 Error text (use /console scriptErrors 1 to see Lua errors):
 ```
 
+## Announcement text
+Plain text for a YouTube community post or a Discord message:
+
+```
+LU - Death Recap v1.0 is out!
+
+Died in a raid and not sure why? Death Recap shows the last 20 seconds before your death: every hit, heal and absorb, with your health after each one. Like the retail death recap, for WotLK 3.3.5a.
+
+- Click [Show Death Recap] in chat, or type /recap
+- Hover a row for details, shift-click to link the spell
+- Browse your last 10 deaths
+- Works alone, skinned automatically if you use ElvUI
+
+Free and open source (MIT).
+Download: https://github.com/LostUnison/LU-DeathRecap/releases/tag/v1.0
+Guide and install steps: https://lostunison.github.io/guides/lu-death-recap.html
+Bugs and ideas: https://github.com/LostUnison/LU-DeathRecap/issues
+Discord: https://discord.gg/8RkvPmG8gt
+```
+
 ## License
 MIT, see LICENSE.
