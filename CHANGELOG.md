@@ -1,7 +1,7 @@
 # Changelog
 
 ## 1.0 (09/12/2026)
-- First public test release.
+- First public release.
 - Records the last 20 seconds of damage, heals and absorbs before each death, 10 deaths kept per character.
 - Window with tooltips, spell links, death history and Report button.
 - Chat link and Release Spirit popup button.

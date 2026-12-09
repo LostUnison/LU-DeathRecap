@@ -32,7 +32,7 @@ Last 10 deaths per character are saved in `WTF\...\SavedVariables\DeathRecapDB.l
 - Only events seen by the combat log are recorded. Deaths without a logged cause (some scripted or instant kills) may show no data or "You died".
 - The last 20 seconds and 40 events before death are kept.
 - Damage shields and splits are counted as damage. Absorbs, resists and blocks show as grey amounts.
-- Tested with a mock only. Real game testing is what this release is for.
+- Developed and checked on Warmane (3.3.5a). Other servers are not verified.
 
 ## Report a bug
 Open an [issue](../../issues) and fill in:
